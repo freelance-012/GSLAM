@@ -256,7 +256,7 @@ public:
     C& at(int ix,int iy){return ((C*)data)[iy*cols+ix];}
 
 
-#if defined(HAS_OPENCV) || defined(HAS_OPENCV3)
+// #if defined(HAS_OPENCV) || defined(HAS_OPENCV3)
 #if CV_VERSION_EPOCH == 2
     inline operator cv::Mat()const
     {
@@ -338,7 +338,7 @@ public:
     }
 #endif
 
-#endif
+// #endif
 
     void release()
     {
