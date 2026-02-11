@@ -142,7 +142,7 @@ class KeyPoint {
         octave(_octave),
         class_id(_class_id) {}
 
-#ifdef __OPENCV_FEATURES_2D_HPP__
+// #ifdef __OPENCV_FEATURES_2D_HPP__
   explicit KeyPoint(const cv::KeyPoint& kp)
       : pt(kp.pt.x, kp.pt.y),
         size(kp.size),
@@ -154,7 +154,7 @@ class KeyPoint {
   operator cv::KeyPoint() const {
     return cv::KeyPoint(pt.x, pt.y, size, angle, response, octave, class_id);
   }
-#endif
+// #endif
   typedef union Cv32suf {
     int i;
     unsigned u;

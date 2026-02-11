@@ -38,11 +38,11 @@
 #include <stddef.h>
 #include <atomic>
 
-#if defined(HAS_OPENCV) || defined(HAS_OPENCV3)
+// #if defined(HAS_OPENCV) || defined(HAS_OPENCV3)
 #include <opencv2/core/core.hpp>
-#else
-typedef unsigned char uchar;
-#endif
+// #else
+// typedef unsigned char uchar;
+// #endif
 
 #ifndef CV_XADD
   #include <mutex>
